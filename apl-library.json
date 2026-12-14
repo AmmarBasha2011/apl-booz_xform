@@ -1,0 +1,20 @@
+{
+  "name": "booz_xform",
+  "package": "booz-xform",
+  "version": "1.0.0",
+  "title": "مكتبة booz_xform للغة APL",
+  "description": "مكتبة booz_xform للغة APL. كلمات عربية للغة APL تلف حزمة booz_xform.",
+  "entry": "booz_xform_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "booz-xform"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "booz_xform"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-booz_xform"
+}
