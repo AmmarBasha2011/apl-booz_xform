@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة booz_xform للغة APL
 
 مكتبة booz_xform للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `booz_xform`.
